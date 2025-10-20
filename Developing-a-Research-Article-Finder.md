@@ -10,6 +10,7 @@ One feature I particularly like is the ability to specify the number of articles
 Even though the interface is simple, using it gives me a sense of satisfaction and makes the task of finding research articles more enjoyable. It’s a small tool, but it has become an important part of my workflow.
 
 **Python Code for the Research Article Finder:**
+[RAF.txt](https://github.com/user-attachments/files/23010230/RAF.txt)
 
 `import tkinter as tk`
 `from tkinter import messagebox, scrolledtext`
