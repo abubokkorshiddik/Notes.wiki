@@ -11,7 +11,7 @@ Even though the interface is simple, using it gives me a sense of satisfaction a
 
 **Python Code for the Research Article Finder:**
 
-``import tkinter as tk`
+`import tkinter as tk`
 `from tkinter import messagebox, scrolledtext`
 `from duckduckgo_search import DDGS`
 `import webbrowser`
@@ -87,4 +87,3 @@ Even though the interface is simple, using it gives me a sense of satisfaction a
 `results_box.bind("<Double-Button-1>", open_link)`
 
 `root.mainloop()`
-`
