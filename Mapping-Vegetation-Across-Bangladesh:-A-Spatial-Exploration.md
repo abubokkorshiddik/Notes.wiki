@@ -1,4 +1,7 @@
-# Mapping Vegetation Across Bangladesh: A Spatial Exploration
+
+<img width="3000" height="2400" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" /><img width="3000" height="2400" alt="Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/c4387026-44b5-47ca-b3c9-6115c6d4825d" /><img width="3000" height="2400" alt="852511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/5a8196d6-6469-417c-96ac-1e7572bc03da" />
+
+
 
 Bangladesh, with its lush landscapes, fertile plains, and dense river networks, offers a unique opportunity to study vegetation patterns at a fine spatial scale. Using publicly available administrative boundary shapefiles and simulated vegetation indices, we created a detailed visualization of vegetation distribution across all 64 districts of the country.
 
@@ -48,3 +51,26 @@ points_list <- lapply(1:nrow(districts), function(i){
 
 veg_points <- do.call(rbind, points_list)
 veg_sf <- st_as_sf(veg_points, coords = c("lon","lat"), crs = 4326)
+
+B <- ggplot() +
+  geom_sf(data = study_area, fill = "gray95", color = "black") +        # country border
+  geom_sf(data = districts, fill = NA, color = "black", size = 0.3) +   # district boundaries
+  geom_sf(data = veg_sf, aes(color = veg_index), size = 0.5, alpha = 0.6) +  # points
+  scale_color_viridis(name = "Vegetation Index") +
+  labs(title = "Vegetation Index Map of Bangladesh") +
+  annotation_scale(location = "bl", width_hint = 0.3, unit_category = "metric") +
+  annotation_north_arrow(location = "tr", which_north = "true",
+                         style = north_arrow_nautical()) +
+  theme_minimal(base_size = 13)
+
+# Save the map
+ggsave(
+  filename = "J:/Bangladesh_vegetation_index_map.png",
+  plot = B,
+  width = 10,
+  height = 8,
+  dpi = 300
+)
+
+
+<img width="3000" height="2400" alt="6511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/2f7583c6-9d99-421a-ab4a-3a075153aeb4" />
