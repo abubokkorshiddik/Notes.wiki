@@ -15,7 +15,7 @@ To capture the spatial variation, we used two main sources of geospatial data:
 2. **Vegetation index**: Since actual satellite-derived vegetation data (e.g., NDVI from MODIS) was not integrated for this demonstration, we simulated vegetation indices. Each district was assigned a random mean vegetation value ranging from 0.3 (sparser vegetation) to 0.9 (dense vegetation). Within each district, multiple points (~500–800 per district) were generated to reflect variation in vegetation levels, enabling a more realistic spread rather than a uniform value.
 
 The spatial points were generated inside each district polygon using **R’s `sf` package**, ensuring they lie within district boundaries. The point-level vegetation values were simulated using normal distributions around each district’s mean, clipped to a plausible range of 0 to 1.
-<img width="450" height="400" alt="Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/c4387026-44b5-47ca-b3c9-6115c6d4825d" />
+<img width="400" height="350" alt="Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/c4387026-44b5-47ca-b3c9-6115c6d4825d" /><img width="400" height="350" alt="6511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/2f7583c6-9d99-421a-ab4a-3a075153aeb4" />
 
 
 ```r
@@ -74,4 +74,3 @@ ggsave(
 )
 
 
-<img width="3000" height="2400" alt="6511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/2f7583c6-9d99-421a-ab4a-3a075153aeb4" />
