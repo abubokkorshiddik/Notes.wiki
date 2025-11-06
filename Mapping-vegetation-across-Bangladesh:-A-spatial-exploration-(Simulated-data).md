@@ -1,5 +1,5 @@
 
-<img width="300" height="250" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" /><img width="300" height="250" alt="852511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/5a8196d6-6469-417c-96ac-1e7572bc03da" />
+<img width="400" height="350" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" /><img width="400" height="350" alt="852511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/5a8196d6-6469-417c-96ac-1e7572bc03da" />
 
 
 
