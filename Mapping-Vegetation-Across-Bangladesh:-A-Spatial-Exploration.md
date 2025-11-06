@@ -1,5 +1,5 @@
 
-<img width="3000" height="2400" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" />
+<img width="300" height="240" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" />
 
 
 
