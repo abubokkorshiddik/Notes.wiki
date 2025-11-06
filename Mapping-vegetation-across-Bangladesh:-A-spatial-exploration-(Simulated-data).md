@@ -1,6 +1,6 @@
 
 <img width="400" height="350" alt="11Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/8719eff8-7557-44ec-8217-4db2375bd666" /><img width="400" height="350" alt="852511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/5a8196d6-6469-417c-96ac-1e7572bc03da" />
-### R Code for Data Generation
+
 
 
 
@@ -19,7 +19,7 @@ The spatial points were generated inside each district polygon using **R’s `sf
 
 <img width="400" height="350" alt="Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/c4387026-44b5-47ca-b3c9-6115c6d4825d" /><img width="400" height="350" alt="6511Bangladesh_vegetation_index_map" src="https://github.com/user-attachments/assets/2f7583c6-9d99-421a-ab4a-3a075153aeb4" />
 
-
+## R Code 
 ```r
 library(sf)
 library(dplyr)
