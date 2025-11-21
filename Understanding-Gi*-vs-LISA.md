@@ -137,7 +137,7 @@ gdf["gi_star"] = gi.Zs
 # Plot hotspot map
 gdf.plot(column="gi_star", cmap="coolwarm", legend=True)
 ```
-##LISA in python
+##  in python
 ```python
 import libpysal
 import esda
