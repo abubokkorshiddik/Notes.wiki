@@ -115,6 +115,7 @@ df$cluster[df$Ii > 0 & df$rate < mean(df$rate)] <- "Low-Low"
 df$cluster[df$Ii < 0 & df$rate > mean(df$rate)] <- "High-Low"
 df$cluster[df$Ii < 0 & df$rate < mean(df$rate)] <- "Low-High"
 plot(df["cluster"], main="LISA Cluster Map")
+```
 
 ## Gi* in Python
 ```python
